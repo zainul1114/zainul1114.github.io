@@ -1218,92 +1218,92 @@ This is an excellent demonstration project for the interview.
 
 Use these 25 questions as a mock interview question bank.
 
-1.  **Explain Slurm architecture and its components.**  
+1.  **Explain Slurm architecture and its components.**
     Explain slurmctld, slurmd, slurmstepd, slurmdbd, MUNGE and their
     communication.
 
-2.  **What happens when a user submits sbatch?**  
+2.  **What happens when a user submits sbatch?**
     Explain validation, scheduling, allocation, launch, execution and
     accounting.
 
-3.  **Difference between sbatch, srun and salloc?**  
+3.  **Difference between sbatch, srun and salloc?**
     Batch submission, job-step execution and interactive resource
     allocation.
 
-4.  **What is MUNGE?**  
+4.  **What is MUNGE?**
     Authentication, shared key, UID/GID consistency and time
     synchronization.
 
-5.  **What is the difference between slurmctld and slurmd?**  
+5.  **What is the difference between slurmctld and slurmd?**
     Controller scheduling versus compute-node job execution.
 
-6.  **How does Slurm schedule jobs?**  
+6.  **How does Slurm schedule jobs?**
     Priority, resources, partitions, backfill and policy.
 
-7.  **What is backfill scheduling?**  
+7.  **What is backfill scheduling?**
     Allowing smaller eligible jobs to run without delaying
     higher-priority reservations.
 
-8.  **What is fair-share scheduling?**  
+8.  **What is fair-share scheduling?**
     Balancing resource consumption across users and accounts.
 
-9.  **What are QoS and TRES?**  
+9.  **What are QoS and TRES?**
     Quality of Service and Trackable Resources.
 
-10. **How do you configure GPU scheduling?**  
+10. **How do you configure GPU scheduling?**
     GRES, gres.conf, NVML, TRES and cgroups.
 
-11. **How do you configure MIG?**  
+11. **How do you configure MIG?**
     GPU autodetection, MIG device discovery and resource configuration
     for the installed release.
 
-12. **Why is a node in DRAIN state?**  
+12. **Why is a node in DRAIN state?**
     Identify the reason, inspect logs and node health, repair and
     resume.
 
-13. **How do you troubleshoot a pending job?**  
+13. **How do you troubleshoot a pending job?**
     Check job reason, resources, priority, partition, dependencies and
     QoS.
 
-14. **What is slurmdbd?**  
+14. **What is slurmdbd?**
     Database daemon responsible for accounting communication.
 
-15. **How do you troubleshoot accounting failures?**  
+15. **How do you troubleshoot accounting failures?**
     Check slurmdbd, MariaDB, authentication, permissions and database
     connectivity.
 
-16. **How do you troubleshoot high controller CPU?**  
+16. **How do you troubleshoot high controller CPU?**
     Analyze job submission rate, scheduling, controller logs, database
     and workload mix.
 
-17. **How do you troubleshoot a node communication issue?**  
+17. **How do you troubleshoot a node communication issue?**
     DNS, routing, firewall, ports, time synchronization and MUNGE.
 
-18. **What are cgroups in Slurm?**  
+18. **What are cgroups in Slurm?**
     Enforcement of CPU, memory and device resource constraints.
 
-19. **How do you configure HA?**  
+19. **How do you configure HA?**
     Primary and backup controllers, shared configuration, state recovery
     and failover.
 
-20. **What is SPANK?**  
+20. **What is SPANK?**
     Slurm Plugin Architecture for Node and job-step customization.
 
-21. **What are Pyxis and Enroot?**  
+21. **What are Pyxis and Enroot?**
     HPC container integration and lightweight container execution.
 
-22. **How do you benchmark Slurm?**  
+22. **How do you benchmark Slurm?**
     Job throughput, latency, scheduling cycles, controller utilization
     and accounting performance.
 
-23. **How do you troubleshoot GPU not detected?**  
+23. **How do you troubleshoot GPU not detected?**
     Driver, NVML, GRES configuration, device visibility and slurmd logs.
 
-24. **How do you support thousands of nodes?**  
+24. **How do you support thousands of nodes?**
     Controller scalability, scheduling configuration, database capacity,
     networking and monitoring.
 
-25. **How do you handle a critical customer incident?**  
+25. **How do you handle a critical customer incident?**
     Impact assessment, evidence collection, isolation, mitigation,
     validation and RCA.
 

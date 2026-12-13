@@ -31,3 +31,9 @@ release-azilehub.sh
 final-release.sh
 add-cloud-tutorials.sh
 add-terraform-training.sh
+/add-python-devops-tutorials.sh
+/add-terrafom-tutorials.sh
+/add-terraform-full-course.sh
+/add-terraform-training.sh
+/add-cloud-tutorials.sh
+/python-for-devops.md
