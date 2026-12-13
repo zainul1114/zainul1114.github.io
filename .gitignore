@@ -5,3 +5,27 @@ _site/
 .env
 .env.*
 !.env.example
+
+# Node.js dependencies
+node_modules/
+
+# Eleventy build output
+_site/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Backup files
+*.bak
+*.bak-*
+*.log
+
+# Local maintenance scripts
+setup-azilehub.sh
+fix-home-layout.sh
+fix-logo.sh
+fix-npm-security.sh
+release-azilehub.sh
+final-release.sh

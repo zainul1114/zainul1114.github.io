@@ -874,3 +874,212 @@ select {
         font-size: 17px;
     }
 }
+
+/* Targeted branding and topic icons */
+.brand { display: inline-flex; align-items: center; gap: 12px; }
+.brand-logo { width: 44px; height: 44px; object-fit: contain; border-radius: 7px; flex-shrink: 0; }
+.topic-card h3 { display: flex; align-items: center; gap: 12px; }
+.topic-icon { width: 42px; height: 42px; flex-shrink: 0; }
+@media (max-width: 600px) { .brand { white-space: normal; gap: 8px; } .brand-logo { width: 36px; height: 36px; } }
+
+
+/* Azilehub Academy header branding */
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.site-header .brand-logo {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    background-color: #ffffff;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+/* Mobile responsive logo */
+
+@media (max-width: 768px) {
+    .site-header .brand-logo {
+        width: 48px;
+        height: 48px;
+    }
+}
+
+
+
+/* ==========================================
+   AZILEHUB ACADEMY - HOME PAGE BRANDING
+   ========================================== */
+
+.home-intro-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 384px);
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 24px;
+}
+
+/* Justified paragraph alignment */
+
+.home-intro-content {
+    min-width: 0;
+}
+
+.home-intro-content p {
+    text-align: justify;
+    text-justify: inter-word;
+    line-height: 1.8;
+    margin-bottom: 24px;
+    hyphens: auto;
+}
+
+/* Home page logo */
+
+.home-intro-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-intro-logo img {
+    display: block;
+    width: 100%;
+    max-width: 384px;
+    height: auto;
+    object-fit: contain;
+    background-color: #ffffff;
+    border: none;
+    box-shadow: none;
+}
+
+/* Tablet layout */
+
+@media (max-width: 1024px) {
+    .home-intro-grid {
+        grid-template-columns: minmax(0, 1fr) 260px;
+        gap: 24px;
+    }
+
+    .home-intro-logo img {
+        max-width: 260px;
+    }
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 768px) {
+    .home-intro-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .home-intro-logo img {
+        max-width: 220px;
+    }
+
+    .home-intro-content p {
+        text-align: justify;
+        line-height: 1.7;
+    }
+}
+
+
+
+/* AZILEHUB HOME INTRO LAYOUT START */
+
+.home-intro .academy-intro {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    width: 100%;
+    max-width: 100%;
+    margin: 24px 0;
+}
+
+/* Left column - paragraphs */
+
+.home-intro .academy-intro-text {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.home-intro .academy-intro-text p.home-copy {
+    text-align: justify;
+    text-justify: inter-word;
+    max-width: none;
+    width: 100%;
+    line-height: 1.8;
+    margin: 0 0 24px;
+}
+
+.home-intro .academy-intro-text p:last-child {
+    margin-bottom: 0;
+}
+
+/* Right column - Academy logo */
+
+.home-intro .academy-intro-image {
+    flex: 0 0 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-intro .academy-intro-image img {
+    display: block;
+    width: 100%;
+    max-width: 384px;
+    height: auto;
+    object-fit: contain;
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    background: #ffffff;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 1024px) {
+    .home-intro .academy-intro {
+        gap: 24px;
+    }
+
+    .home-intro .academy-intro-image {
+        flex: 0 0 240px;
+    }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 768px) {
+    .home-intro .academy-intro {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .home-intro .academy-intro-text {
+        flex: none;
+        width: 100%;
+    }
+
+    .home-intro .academy-intro-image {
+        flex: none;
+        width: 100%;
+    }
+
+    .home-intro .academy-intro-image img {
+        max-width: 224px;
+    }
+}
+
+/* AZILEHUB HOME INTRO LAYOUT END */
