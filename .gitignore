@@ -30,3 +30,4 @@ fix-npm-security.sh
 release-azilehub.sh
 final-release.sh
 add-cloud-tutorials.sh
+add-terraform-training.sh
